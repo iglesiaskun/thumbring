@@ -363,6 +363,24 @@ ao seu navegador padrão. A janela de configurações mostra só as páginas do
 próprio Thumbring, que vêm junto com ele, no WebView2 Runtime que vem com o
 Windows.
 
+O Thumbring guarda um log no seu computador, em
+`%LOCALAPPDATA%\thumbring\engine.log`, para ajudar a configurar os perfis por
+aplicativo e a descobrir a causa de problemas. Com a data e a hora de cada
+registro, ele anota:
+
+- o nome do `.exe` de cada aplicativo que recebe o foco;
+- os gestos e as ações do anel que você usa, o aplicativo em que o gesto foi
+  feito e o comando executado, incluindo qualquer endereço ou caminho que
+  esteja nesse comando;
+- quando o Thumbring inicia, encerra ou recarrega as configurações, e os
+  erros.
+
+O Thumbring nunca envia o log para lugar nenhum. Ele guarda só dois arquivos:
+o log da execução atual e, em `engine.log.1`, o da anterior. Cada início
+substitui o arquivo mais antigo. Para apagá-los, encerre o Thumbring e apague
+a pasta `%LOCALAPPDATA%\thumbring`. Desinstalar o Thumbring não apaga essa
+pasta.
+
 ## Licença
 
 O Thumbring é distribuído sob a [licença MIT](LICENSE-MIT) ou a
