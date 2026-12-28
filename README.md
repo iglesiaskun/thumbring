@@ -343,6 +343,21 @@ command in your settings that opens a URL hands it to your default browser.
 The settings window shows only Thumbring's own pages, which come with it, on
 the WebView2 Runtime that comes with Windows.
 
+Thumbring keeps a log on your computer, at
+`%LOCALAPPDATA%\thumbring\engine.log`, to help you set up app profiles and
+find the cause of problems. With the date and time of each entry, it records:
+
+- the `.exe` name of each app that gets focus;
+- the gestures and ring actions you use, the app a gesture was made in and the
+  command that ran, including any web address or path in that command;
+- when Thumbring starts, stops or reloads its settings, and any errors.
+
+Thumbring never sends the log anywhere. It keeps only two files: the log of
+the current run and, in `engine.log.1`, the log of the previous one. Each
+start replaces the older file. To delete them, quit Thumbring and delete the
+`%LOCALAPPDATA%\thumbring` folder. Uninstalling Thumbring does not delete that
+folder.
+
 ## License
 
 Thumbring is dual licensed under the [MIT license](LICENSE-MIT) or the
